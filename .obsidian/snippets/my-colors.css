@@ -1,0 +1,29 @@
+/* @settings
+
+name: My Colors
+id: my-colors
+settings:
+  -
+    id: my-title
+    title: My Settings
+    type: heading
+    level: 0
+  -
+    id: my-accent
+    title: Accent Color
+    description: Changes the Obsidian accent color
+    type: variable-color
+    format: hex
+    default: "#007AFF"
+
+*/
+
+body {
+    --interactive-accent: var(--my-accent);
+    --text-accent: var(--my-accent);
+}
+
+/* Text marked with class="my-colors" */
+.my-colors {
+    color: var(--my-accent) !important;
+}
