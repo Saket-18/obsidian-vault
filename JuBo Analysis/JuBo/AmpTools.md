@@ -1,3 +1,3 @@
-- This is the implementation of [[JüBo DCC]] for HADES Data, for $pp \rightarrow p n \pi^{+}$ and $pp \rightarrow p p \pi^{0}$ .
+- This is the implementation of [[JüBo DCC]] for HADES Data, for $pp \rightarrow pn\pi^{+}$ and $pp \rightarrow p p \pi^{0}$ .
 - The package contains code snippet to calculate the [[JüBoAmp|Jülich Bonn Amplitude]].
 - For Wigner-d calculations, refer to [[Wigner-d]] code snippet.
